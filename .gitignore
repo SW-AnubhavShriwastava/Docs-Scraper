@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Scraped documentation output
+docs/
+output/
+SCRAPE_SUMMARY.json
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Environment & IDE
+.env
+.env.local
+.vscode/
+.idea/

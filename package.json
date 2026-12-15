@@ -1,0 +1,29 @@
+{
+  "name": "docs-scraper",
+  "version": "1.0.0",
+  "description": "Universal Documentation Scraper with Playwright, pristine Markdown extraction, and Turndown fallback",
+  "main": "scrape.js",
+  "bin": {
+    "docs-scraper": "./scrape.js"
+  },
+  "scripts": {
+    "start": "node scrape.js",
+    "scrape": "node scrape.js",
+    "scrape:litellm": "node scrape.js https://docs.litellm.ai/docs/ ../docs/LiteLLM",
+    "scrape:test": "node scrape.js https://docs.litellm.ai/docs/ ../docs/LiteLLM --limit 5"
+  },
+  "keywords": [
+    "documentation",
+    "scraper",
+    "playwright",
+    "markdown",
+    "litellm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.58.2",
+    "turndown": "^7.2.1",
+    "turndown-plugin-gfm": "^1.0.2"
+  }
+}
