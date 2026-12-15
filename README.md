@@ -49,8 +49,8 @@ When integrating a new API or library, AI models often rely on stale training da
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/<your-username>/docs-scraper.git
-   cd docs-scraper
+   git clone https://github.com/SW-AnubhavShriwastava/Docs-Scraper.git
+   cd Docs-Scraper
    ```
 
 2. **Install dependencies:**
